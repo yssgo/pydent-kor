@@ -117,11 +117,12 @@ def pystr(dlgstr):
 def getPyEncodingName(bufferid=None):
     #indent-off
     name_to_encoding = {
-        'ENC8BIT':'mbcs', #ANSI
+        'ENC8BIT':'mbcs', # ANSI
         'COOKIE':'utf_8', # UTF-8
         'UTF8': 'utf_8_sig', # UTF-8-BOM
-        'UCS2BE': 'utf_16_be', # UCS2-BE BOM
-        'UCS2LE': 'utf_16_le', # UCS2-LE BOM
+        'UTF8_NOBOM': 'utf_8', # UTF-8
+        'UCS2BE': 'utf_16_be', # UCS2-BE BOM # UTF-16 BE
+        'UCS2LE': 'utf_16_le', # UCS2-LE BOM # UTF-16 LE
     }
     #indent-on
     if bufferid==None:
